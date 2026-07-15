@@ -1,0 +1,50 @@
+ #container{
+            width: 100%;
+            background-color: #D9ECEA;
+            
+            
+         }
+         #navbar{
+                height: 75px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-left: 100px;
+            padding-right: 100px;
+            }
+             #logo,#menublock,#signin{
+                 height: 75px;
+                 font-size: 20px;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+           }
+           #menublock a,#signin a{
+               text-decoration: none;
+               color: black;
+               font-size: 18px;
+            display:flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+           }
+        #logo{
+            padding-left: 70px;
+        }
+        #sft{
+            border-radius: 25px;
+            background-color: #1A7A6E;
+            color: white;
+            margin-left: 20px;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        span{
+            color: #1A7A6E;
+        }
+
+
+        /* --- Desktop / Laptop Layout (Default) --- */

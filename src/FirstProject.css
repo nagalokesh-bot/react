@@ -1,0 +1,151 @@
+.snapx {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+  background: #f7f9fb;
+  color: #333;
+}
+
+.snapx span {
+  color: #00b4d8;
+}
+
+ img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  display: block;
+}
+
+ .card {
+    width: 100%;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+ .navbar {
+    height: 75px;
+  background: white;
+  border-bottom: 1px solid #eee;
+}
+
+ .nav-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+ .logo {
+  font-size: 24px;
+  font-weight: bold;
+  text-decoration: none;
+  color: #222;
+}
+
+.snapx .nav-links a {
+  text-decoration: none;
+  margin-right: 15px;
+}
+
+.snapx .hero {
+background-image: url('C:\Users\DELL\OneDrive\Desktop\React\MyReactProject\src\assets\banner-bg.jpg');
+background-size: cover/contain;
+  color: white;
+  text-align: center;
+  padding: 80px 0 180px 0;
+}
+
+.snapx .hero h1 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.snapx .hero p {
+  max-width: 850px;
+  margin: 0 auto 25px;
+  opacity: 0.9;
+  font-size: small;
+}
+
+.snapx .btn-outline-white {
+  display: inline-block;
+  padding: 10px 20px;
+  border: 2px solid white;
+  color: white;
+  text-decoration: none;
+  border-radius: 20px;
+}
+
+.snapx .featured {
+  margin-top: -120px;
+  margin-bottom: 40px;
+}
+
+.snapx .text-card {
+  padding: 20px;
+}
+
+.snapx .cat-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 15px;
+}
+
+.snapx .btn-blue {
+  background: #00b4d8;
+  border-color: #00b4d8;
+}
+
+.snapx .grid-3, 
+.snapx .grid-4 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.snapx .closed-section {
+  background: url('C:\Users\DELL\OneDrive\Desktop\React\MyReactProject\src\assets\closed-bg.jpg') center/cover;
+}
+
+.snapx .h-fit {
+  height: fit-content;
+}
+
+.snapx .btn-plan {
+  border-color: #00BCFC;
+  background-color: white;
+  color: #00b4d8;
+  border-radius: 5px;
+  margin-top: 4vh;
+  padding: 1vh 4vh;
+  border: 1px solid #00BCFC;
+  cursor: pointer;
+}
+
+.snapx .snapx-footer {
+  background-color: #00b4d8;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 75px;
+}
+
+@media (min-width: 768px) {
+  .snapx .grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .snapx .grid-4 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .snapx .hero h1 {
+    font-size: 3rem;
+  }
+}
